@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "trustamove-api-v1",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "trustamove-db",
+      "database_id": "b9405b96-d278-4941-b72c-b6de2780ea6c"
+    }
+  ]
+}
